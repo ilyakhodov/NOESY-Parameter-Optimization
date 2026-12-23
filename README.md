@@ -1,6 +1,6 @@
 # NOESY Parameter Optimization
 
-Python tools for automated processing and evaluation of two-dimensional (^{1})H–(^{1})H NOESY spectra. The scripts focus on **data-processing parameters**, not the optimization of acquisition mixing times.
+Python tools for automated processing and evaluation of two-dimensional ¹H–¹H NOESY spectra. The scripts focus on **data-processing parameters**, not the optimization of acquisition mixing times.
 
 ## Scripts
 
