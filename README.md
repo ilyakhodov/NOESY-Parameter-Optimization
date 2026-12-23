@@ -34,3 +34,11 @@ MAT files must contain `fid`, `XAxis`, and `YAxis`. TopSpin users should install
 The processing workflow compares phase corrections, apodization, baseline correction, and spectral quality metrics (peak integrals, widths, noise and signs). Confirm the selected processing recipe against the experimental data; use copies of datasets when validating the workflow. The original numerical algorithms are preserved. Comments and docstrings are in English; existing runtime messages and plot labels are retained. The integrated TopSpin workflow has not been tested on an instrument as part of this publication.
 
 No experimental spectra or instrument data are included.
+
+
+## Related publications
+
+Selected studies illustrating the application of NOESY to the conformational analysis of flexible drug molecules:
+
+1. Khodov, I. A.; Efimov, S. V.; Klochkov, V. V.; Alper, G. A.; Batista de Carvalho, L. A. E. [Determination of preferred conformations of ibuprofen in chloroform by 2D NOE spectroscopy](https://doi.org/10.1016/j.ejps.2014.08.005). *European Journal of Pharmaceutical Sciences* **65** (2014), 65–73. An investigation of solution conformer populations using interproton distances derived from 2D NOESY.
+2. Kovalev, A.; Belov, K.; Barrera, Y.; Kaya, S.; Khodov, I. [Syn–Anti Conformational Equilibrium of Indomethacin: A Combined NOESY and Quantum Chemical Study](https://doi.org/10.1007/s11095-026-04162-9). *Pharmaceutical Research* **43** (2026), 3317–3332. A combined experimental and computational approach to conformational equilibrium.
