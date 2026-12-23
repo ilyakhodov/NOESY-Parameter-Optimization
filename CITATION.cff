@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as described below."
+title: "NOESY Parameter Optimization"
+type: software
+authors:
+  - family-names: Khodov
+    given-names: Ilya A.
+    orcid: "https://orcid.org/0000-0003-2439-9290"
+repository-code: "https://github.com/ilyakhodov/NOESY-Parameter-Optimization"
+url: "https://github.com/ilyakhodov/NOESY-Parameter-Optimization"
+license: MIT
+keywords:
+  - NOESY
+  - NMR spectroscopy
+  - Spectral processing
+  - Parameter optimization
+  - Conformational analysis
